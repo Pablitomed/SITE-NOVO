@@ -1,0 +1,122 @@
+[
+  {
+    "id": "001",
+    "numero": 1,
+    "nome": "Maria Clara Machado",
+    "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    "bio": "Escritora, dramaturga e diretora teatral brasileira, pioneira do teatro infantil no Brasil. Fundou o Tablado, escola de teatro que revolucionou a formação artística no país.",
+    "email": "cadeira001@aflp.org.br",
+    "telefone": "(41) 3333-0001",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1975,
+    "patrona": "Júlia Lopes de Almeida"
+  },
+  {
+    "id": "002",
+    "numero": 2,
+    "nome": "Ana Maria Machado",
+    "foto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    "bio": "Escritora e jornalista brasileira, membro da Academia Brasileira de Letras. Autora de mais de 100 livros, traduzidos para diversos idiomas, com foco em literatura infantil e juvenil.",
+    "email": "cadeira002@aflp.org.br",
+    "telefone": "(41) 3333-0002",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1978,
+    "patrona": "Cecília Meireles"
+  },
+  {
+    "id": "003",
+    "numero": 3,
+    "nome": "Lygia Fagundes Telles",
+    "foto": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400&h=400&fit=crop",
+    "bio": "Uma das mais importantes escritoras brasileiras, conhecida por seus contos e romances que exploram a psicologia feminina e as complexidades das relações humanas.",
+    "email": "cadeira003@aflp.org.br",
+    "telefone": "(41) 3333-0003",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1980,
+    "patrona": "Rachel de Queiroz"
+  },
+  {
+    "id": "004",
+    "numero": 4,
+    "nome": "Clarice Lispector",
+    "foto": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop",
+    "bio": "Escritora e jornalista nascida na Ucrânia e naturalizada brasileira. Considerada uma das mais importantes escritoras brasileiras do século XX, conhecida por seu estilo introspectivo e inovador.",
+    "email": "cadeira004@aflp.org.br",
+    "telefone": "(41) 3333-0004",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1982,
+    "patrona": "Adélia Prado"
+  },
+  {
+    "id": "005",
+    "numero": 5,
+    "nome": "Cora Coralina",
+    "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop",
+    "bio": "Poetisa e contista brasileira, considerada uma das mais importantes escritoras do Brasil. Sua obra é marcada pela temática do cotidiano e da vida simples do interior de Goiás.",
+    "email": "cadeira005@aflp.org.br",
+    "telefone": "(41) 3333-0005",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1985,
+    "patrona": "Hilda Hilst"
+  },
+  {
+    "id": "006",
+    "numero": 6,
+    "nome": "Martha Medeiros",
+    "foto": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&h=400&fit=crop",
+    "bio": "Escritora, cronista e jornalista brasileira. Conhecida por suas crônicas sobre comportamento, relacionamentos e cotidiano, publicadas em diversos veículos de comunicação.",
+    "email": "cadeira006@aflp.org.br",
+    "telefone": "(41) 3333-0006",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1988,
+    "patrona": "Marina Colasanti"
+  },
+  {
+    "id": "007",
+    "numero": 7,
+    "nome": "Nélida Piñon",
+    "foto": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&h=400&fit=crop",
+    "bio": "Escritora brasileira, primeira mulher a presidir a Academia Brasileira de Letras. Sua obra é marcada pela experimentação linguística e pela exploração de temas universais.",
+    "email": "cadeira007@aflp.org.br",
+    "telefone": "(41) 3333-0007",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1990,
+    "patrona": "Lya Luft"
+  },
+  {
+    "id": "008",
+    "numero": 8,
+    "nome": "Conceição Evaristo",
+    "foto": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400&h=400&fit=crop",
+    "bio": "Escritora brasileira, uma das principais vozes da literatura afro-brasileira contemporânea. Sua obra aborda temas como racismo, desigualdade social e a experiência da mulher negra no Brasil.",
+    "email": "cadeira008@aflp.org.br",
+    "telefone": "(41) 3333-0008",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1992,
+    "patrona": "Carolina Maria de Jesus"
+  },
+  {
+    "id": "009",
+    "numero": 9,
+    "nome": "Fernanda Montenegro",
+    "foto": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=400&fit=crop",
+    "bio": "Atriz brasileira, considerada uma das maiores atrizes do país. Embora conhecida principalmente por sua carreira no teatro, cinema e televisão, também é autora de textos e memórias.",
+    "email": "cadeira009@aflp.org.br",
+    "telefone": "(41) 3333-0009",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1995,
+    "patrona": "Fernanda Torres"
+  },
+  {
+    "id": "010",
+    "numero": 10,
+    "nome": "Eliane Brum",
+    "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    "bio": "Jornalista, escritora e documentarista brasileira. Conhecida por suas reportagens investigativas e por dar voz a pessoas e comunidades marginalizadas.",
+    "email": "cadeira010@aflp.org.br",
+    "telefone": "(41) 3333-0010",
+    "linkedin": "https://linkedin.com/in/exemplo",
+    "anoPosse": 1998,
+    "patrona": "Tatiana Salem Levy"
+  }
+]

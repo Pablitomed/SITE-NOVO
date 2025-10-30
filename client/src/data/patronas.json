@@ -1,0 +1,92 @@
+[
+  {
+    "id": "001",
+    "nome": "Júlia Lopes de Almeida",
+    "foto": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51?w=400&h=400&fit=crop",
+    "bio": "Escritora brasileira, pioneira do feminismo literário no Brasil. Autora de romances, contos e crônicas que abordavam a condição da mulher na sociedade.",
+    "anoNascimento": 1862,
+    "anoFalecimento": 1934,
+    "obrasPrincipais": "A Família Medeiros, A Viúva Simões, A Falência"
+  },
+  {
+    "id": "002",
+    "nome": "Cecília Meireles",
+    "foto": "https://images.unsplash.com/photo-1619895092538-128341789043?w=400&h=400&fit=crop",
+    "bio": "Poetisa, pintora, professora e jornalista brasileira. Considerada uma das vozes líricas mais importantes da língua portuguesa.",
+    "anoNascimento": 1901,
+    "anoFalecimento": 1964,
+    "obrasPrincipais": "Romanceiro da Inconfidência, Viagem, Mar Absoluto"
+  },
+  {
+    "id": "003",
+    "nome": "Rachel de Queiroz",
+    "foto": "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=400&h=400&fit=crop",
+    "bio": "Escritora, tradutora, romancista, cronista e jornalista brasileira. Primeira mulher a ingressar na Academia Brasileira de Letras.",
+    "anoNascimento": 1910,
+    "anoFalecimento": 2003,
+    "obrasPrincipais": "O Quinze, As Três Marias, Memorial de Maria Moura"
+  },
+  {
+    "id": "004",
+    "nome": "Adélia Prado",
+    "foto": "https://images.unsplash.com/photo-1592621385612-4d7129426394?w=400&h=400&fit=crop",
+    "bio": "Poetisa e prosadora brasileira, conhecida por sua poesia que mescla o sagrado e o cotidiano, o místico e o corporal.",
+    "anoNascimento": 1935,
+    "anoFalecimento": null,
+    "obrasPrincipais": "Bagagem, O Coração Disparado, Terra de Santa Cruz"
+  },
+  {
+    "id": "005",
+    "nome": "Hilda Hilst",
+    "foto": "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?w=400&h=400&fit=crop",
+    "bio": "Poetisa, cronista, dramaturga e ficcionista brasileira. Considerada uma das mais importantes escritoras brasileiras do século XX.",
+    "anoNascimento": 1930,
+    "anoFalecimento": 2004,
+    "obrasPrincipais": "A Obscena Senhora D, Fluxo-Floema, Júbilo, Memória, Noviciado da Paixão"
+  },
+  {
+    "id": "006",
+    "nome": "Marina Colasanti",
+    "foto": "https://images.unsplash.com/photo-1560087637-bf797bc7796a?w=400&h=400&fit=crop",
+    "bio": "Escritora, jornalista e tradutora ítalo-brasileira, conhecida por seus contos de fadas modernos e literatura infantil.",
+    "anoNascimento": 1937,
+    "anoFalecimento": null,
+    "obrasPrincipais": "A Morada do Ser, Uma Ideia Toda Azul, Doze Reis e a Moça no Labirinto do Vento"
+  },
+  {
+    "id": "007",
+    "nome": "Lya Luft",
+    "foto": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
+    "bio": "Escritora e tradutora brasileira, autora de romances que exploram as complexidades das relações humanas e da psicologia feminina.",
+    "anoNascimento": 1938,
+    "anoFalecimento": null,
+    "obrasPrincipais": "As Parceiras, A Asa Esquerda do Anjo, O Quarto Fechado"
+  },
+  {
+    "id": "008",
+    "nome": "Carolina Maria de Jesus",
+    "foto": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop",
+    "bio": "Escritora brasileira, autora de 'Quarto de Despejo', obra que retrata a vida nas favelas de São Paulo e se tornou um marco da literatura brasileira.",
+    "anoNascimento": 1914,
+    "anoFalecimento": 1977,
+    "obrasPrincipais": "Quarto de Despejo, Casa de Alvenaria, Diário de Bitita"
+  },
+  {
+    "id": "009",
+    "nome": "Fernanda Torres",
+    "foto": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&h=400&fit=crop",
+    "bio": "Atriz e escritora brasileira, autora de romances e crônicas que exploram o cotidiano e as relações contemporâneas.",
+    "anoNascimento": 1965,
+    "anoFalecimento": null,
+    "obrasPrincipais": "Fim, A Glória e Seu Cortejo de Horrores"
+  },
+  {
+    "id": "010",
+    "nome": "Tatiana Salem Levy",
+    "foto": "https://images.unsplash.com/photo-1598550874175-4d0ef436c909?w=400&h=400&fit=crop",
+    "bio": "Escritora brasileira, autora de romances que abordam temas como identidade, memória e diáspora.",
+    "anoNascimento": 1979,
+    "anoFalecimento": null,
+    "obrasPrincipais": "A Chave de Casa, Dois Rios, Vista Chinesa"
+  }
+]

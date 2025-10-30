@@ -1,0 +1,74 @@
+[
+  {
+    "id": "001",
+    "nome": "Helena Kolody",
+    "foto": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop",
+    "bio": "Poetisa brasileira, considerada uma das mais importantes vozes da poesia paranaense. Fundadora e primeira presidente da Academia Feminina de Letras do Paraná.",
+    "mandato": "1970-1975",
+    "realizacoes": "Fundação da AFLP, estabelecimento das primeiras 20 cadeiras, criação do estatuto da academia."
+  },
+  {
+    "id": "002",
+    "nome": "Inês Oseki-Dépré",
+    "foto": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
+    "bio": "Tradutora, poeta e professora universitária. Responsável por ampliar o diálogo da AFLP com instituições literárias internacionais.",
+    "mandato": "1975-1980",
+    "realizacoes": "Expansão internacional, parcerias com academias francesas, publicação de antologias bilíngues."
+  },
+  {
+    "id": "003",
+    "nome": "Odette de Barros Mott",
+    "foto": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&h=400&fit=crop",
+    "bio": "Historiadora e escritora, especializada em história das mulheres no Brasil. Fortaleceu o arquivo histórico da AFLP.",
+    "mandato": "1980-1985",
+    "realizacoes": "Criação do arquivo histórico, digitalização de documentos, projeto de memória oral."
+  },
+  {
+    "id": "004",
+    "nome": "Tânia Jamardo Faillace",
+    "foto": "https://images.unsplash.com/photo-1598550874175-4d0ef436c909?w=400&h=400&fit=crop",
+    "bio": "Ilustradora e escritora de literatura infantil. Promoveu a literatura para crianças e jovens dentro da academia.",
+    "mandato": "1985-1990",
+    "realizacoes": "Criação do prêmio literário infantil, oficinas de escrita para jovens, parcerias com escolas."
+  },
+  {
+    "id": "005",
+    "nome": "Lya Luft",
+    "foto": "https://images.unsplash.com/photo-1560087637-bf797bc7796a?w=400&h=400&fit=crop",
+    "bio": "Escritora e tradutora brasileira, conhecida por seus romances que exploram a condição feminina e as relações familiares.",
+    "mandato": "1990-1995",
+    "realizacoes": "Modernização da sede, criação do site da AFLP, lançamento de revista literária."
+  },
+  {
+    "id": "006",
+    "nome": "Marina Colasanti",
+    "foto": "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?w=400&h=400&fit=crop",
+    "bio": "Escritora, jornalista e tradutora ítalo-brasileira. Autora de contos, crônicas e literatura infantil premiada.",
+    "mandato": "1995-2000",
+    "realizacoes": "Expansão para 40 cadeiras, criação de comissões temáticas, eventos literários mensais."
+  },
+  {
+    "id": "007",
+    "nome": "Ignez Loyola Brandão",
+    "foto": "https://images.unsplash.com/photo-1592621385612-4d7129426394?w=400&h=400&fit=crop",
+    "bio": "Escritora e jornalista brasileira, conhecida por suas obras que abordam questões sociais e políticas com perspectiva feminista.",
+    "mandato": "2000-2005",
+    "realizacoes": "Projeto de inclusão digital, biblioteca virtual, parcerias com universidades."
+  },
+  {
+    "id": "008",
+    "nome": "Rosana Bond",
+    "foto": "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=400&h=400&fit=crop",
+    "bio": "Escritora paranaense, autora de romances e contos que exploram a identidade cultural do Paraná.",
+    "mandato": "2005-2010",
+    "realizacoes": "Fortalecimento da identidade regional, projeto de literatura paranaense, eventos culturais."
+  },
+  {
+    "id": "009",
+    "nome": "Cristina Ferreira Pinto",
+    "foto": "https://images.unsplash.com/photo-1619895092538-128341789043?w=400&h=400&fit=crop",
+    "bio": "Professora universitária e pesquisadora de literatura brasileira contemporânea. Atual presidente da AFLP.",
+    "mandato": "2010-Presente",
+    "realizacoes": "Digitalização completa do acervo, presença nas redes sociais, eventos híbridos pós-pandemia."
+  }
+]
